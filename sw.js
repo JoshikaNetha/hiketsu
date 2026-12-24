@@ -1,6 +1,6 @@
 
-const cacheName='hiketsu-'+self.registration.scope+'-'+1798111552768
-const files=["./","icon.png","index.html","manifest.webmanifest","mark.svg","small.png","assets/index-CKNVb8ET.js","assets/index-DQBJKHVZ.css"]
+const cacheName='hiketsu-'+self.registration.scope+'-'+1798111917016
+const files=["./","icon.png","index.html","manifest.webmanifest","mark.svg","small.png","assets/index-DQBJKHVZ.css","assets/index-qVWxw_SU.js"]
 self.oninstall=e=>e.waitUntil(caches.open(cacheName).then(c=>c.addAll(files)))
 self.onactivate=e=>e.waitUntil((async()=>{
  for(const key of await caches.keys())if(key.startsWith('hiketsu-'+self.registration.scope+'-')&&key!==cacheName)await caches.delete(key)
